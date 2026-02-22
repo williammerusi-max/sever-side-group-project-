@@ -1,0 +1,11 @@
+CREATE DATABASE IF NOT EXISTS math_eval;
+USE math_eval;
+
+CREATE TABLE IF NOT EXISTS evaluations (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  value1 DOUBLE NOT NULL,
+  value2 DOUBLE NOT NULL,
+  operation ENUM('add','sub','mul','div') NOT NULL,
+  result DOUBLE NOT NULL,
+  created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
